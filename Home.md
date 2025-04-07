@@ -2,7 +2,7 @@
 ### [Service](https://github.com/Mminjae/Skeleton_project/wiki/Service)
 
 # 📃 Web Preview
-### [Web Preview]
+### [Web Preview](https://github.com/Mminjae/Skeleton_project/wiki/Web-Preview)
 
 # 📃 Project Structure
 ### [Project Structure](https://github.com/Mminjae/Skeleton_project/wiki/Project-Structure)
